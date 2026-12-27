@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+- Fixed: a new character could not be created, the console showed `attempt to index a number value (local 'person')`
+- When something goes wrong while creating a character, the screen comes back with a message
+
 ## 1.2.0
 - QBCore and ESX
 - The camera flies across the map to the character, the spawn menu is not needed anymore

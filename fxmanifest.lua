@@ -5,7 +5,7 @@ lua54 'yes'
 name 'eg-multichar'
 author 'EG Studios'
 description 'EG-MULTICHAR. Character selection for Qbox, QBCore and ESX: three characters sit together in five places, then the camera flies across the map to the chosen one'
-version '1.2.0'
+version '1.2.1'
 
 shared_scripts {
     '@ox_lib/init.lua',

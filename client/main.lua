@@ -192,17 +192,22 @@ local function button(name, run)
 end
 
 ---The page gets its answer at once, because it is closed when `run` is done
-local function start(run, ...)
+local function start(run)
     busy = true
-    CreateThread(function(...)
-        local ok, problem = pcall(run, ...)
+    CreateThread(function() -- a thread gets no arguments of its own
+        local ok, problem = pcall(run)
         busy = false
         if ok then return end
         lib.print.error(problem)
         Arrival.cancel()
-        if not open then Stage.freePlayer() end
+        if open then -- still on the screen: show it again
+            UI('failed', locale('error.general'))
+            focus()
+        else
+            Stage.freePlayer()
+        end
         DoScreenFadeIn(500)
-    end, ...)
+    end)
 end
 
 button('choose', function(data)
@@ -247,7 +252,7 @@ RegisterNUICallback('create', function(data, done)
     local new, problem = person(data, Bridge.form)
     if not new then return done({ ok = false, error = locale(problem) }) end
     done({ ok = true })
-    start(create, new)
+    start(function() create(new) end)
 end)
 
 RegisterNUICallback('play', function(_, done)
