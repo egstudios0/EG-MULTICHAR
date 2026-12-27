@@ -1,0 +1,19 @@
+name: Bug
+description: Something does not work the way it should
+labels: [bug]
+body:
+  - type: input
+    id: line
+    attributes:
+      label: The line from your server console
+      placeholder: framework qbx | language en
+    validations: { required: true }
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do, and what did you see?
+    validations: { required: true }
+  - type: textarea
+    id: errors
+    attributes:
+      label: Errors from the server console or F8
