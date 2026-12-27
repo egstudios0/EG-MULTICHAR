@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EG-MULTICHAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" hidden>
+  <div class="shade"></div>
+  <header>
+    <p id="server"></p>
+    <p id="count"></p>
+  </header>
+
+  <section class="place">
+    <button id="prev" aria-label="prev"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div>
+      <h2 id="placeName"></h2>
+      <p id="placeText"></p>
+      <div id="ticks"></div>
+    </div>
+    <button id="next" aria-label="next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </section>
+
+  <div id="tags"></div>
+
+  <section class="who" id="who">
+    <h1><span id="first"></span><span id="last"></span></h1>
+    <p id="work"></p>
+    <p id="seen"></p>
+    <dl id="facts"></dl>
+    <div class="acts">
+      <button class="go" id="play"><span></span><kbd>Enter</kbd></button>
+      <button class="quiet" id="remove"></button>
+    </div>
+  </section>
+
+  <form class="who" id="form" hidden autocomplete="off">
+    <h1 class="draft"><span id="dFirst"></span><span id="dLast"></span></h1>
+    <div class="row">
+      <label><span data-t="form.first"></span><input id="iFirst" maxlength="24" spellcheck="false"></label>
+      <label><span data-t="form.last"></span><input id="iLast" maxlength="24" spellcheck="false"></label>
+    </div>
+    <div class="row">
+      <fieldset class="date"><legend data-t="form.birth"></legend>
+        <input id="iDay" inputmode="numeric" maxlength="2"><input id="iMonth" inputmode="numeric" maxlength="2"><input id="iYear" inputmode="numeric" maxlength="4">
+      </fieldset>
+      <fieldset class="pair"><legend data-t="form.gender"></legend>
+        <button type="button" data-gender="0" data-t="form.male"></button><button type="button" data-gender="1" data-t="form.female"></button>
+      </fieldset>
+    </div>
+    <label class="nation" id="nation"><span data-t="form.nation"></span><input id="iNation" maxlength="50" spellcheck="false"><ul id="nations" hidden></ul></label>
+    <label id="story"><span data-t="form.story"></span><textarea id="iStory" rows="2" maxlength="900" spellcheck="false"></textarea></label>
+    <p class="problem" id="problem" role="alert"></p>
+    <div class="acts">
+      <button class="go" id="make" type="submit"><span data-t="form.create"></span></button>
+      <button class="quiet" id="back" type="button" data-t="form.back"></button>
+    </div>
+  </form>
+
+  <footer id="keys"></footer>
+
+  <div id="ask" hidden>
+    <div class="box">
+      <h2 id="askTitle"></h2>
+      <p id="askText"></p>
+      <input id="askName" spellcheck="false">
+      <div class="acts">
+        <button class="danger" id="askYes" disabled data-t="delete.yes"></button>
+        <button class="quiet" id="askNo" data-t="delete.no"></button>
+      </div>
+    </div>
+  </div>
+</main>
+<section id="arrive" hidden><h1><span id="aFirst"></span><span id="aLast"></span></h1><p id="aZone"></p></section>
+<aside id="editor" hidden></aside>
+<script src="app.js"></script>
+</body>
+</html>
