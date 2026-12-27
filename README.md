@@ -2,15 +2,15 @@
 
 **A free character selection for FiveM. Three characters sit together in one of five places. Pick one and the camera glides over. Press play and it flies you to your last location.**
 
-![EG-MULTICHAR](docs/cover.jpg)
+[![EG-MULTICHAR trailer](docs/cover.jpg)](https://www.youtube.com/watch?v=BioB9Kd9NBI)
 
 [![Join our Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/mhUcjX6zDM)
 
-[What you get](#what-you-get) | [Install](#install) | [Settings](#settings) | [Discord](https://discord.com/invite/mhUcjX6zDM)
+[Watch the trailer](https://www.youtube.com/watch?v=BioB9Kd9NBI) | [What you get](#what-you-get) | [Install](#install) | [Settings](#settings) | [Discord](https://discord.com/invite/mhUcjX6zDM)
 
 ![The camera glides from one character to the next](docs/preview.gif)
 
-The scenes in the pictures are from the game and the menus are the real ones. The names are examples.
+The scenes in the pictures are from the game and the menus are the real ones. The names are examples. The camp at the start and the end of the trailer is a game screenshot that was animated with AI.
 
 ## What you get
 
